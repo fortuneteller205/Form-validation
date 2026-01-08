@@ -1,0 +1,148 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+     background:linear-gradient(125deg,#4169e1,#000000);
+}
+
+
+
+.container{
+    width: 100%;
+    min-height:100vh;
+   
+    padding:12px;
+    box-shadow:none;
+}
+.todo-app{
+    width:100%;
+    max-width:540px;
+    background:#67bed9;
+    margin: 100px auto 25px;
+    padding:42px 30px 75px ;
+    border-radius: 15px;
+   box-shadow:5px 0 5px 0  rgb(167,66,245);
+}
+
+ .todo-app h2{
+   color:white;
+   display:flex;
+   align-items: center;
+   margin-bottom: 25px;
+   background:none;
+ }
+ .todo-app h2 img{
+    width:35px;
+    margin-left:14px;
+    background:none;
+ }
+ .site{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    color: aliceblue;
+    background:#a0a5a6;
+    border-radius:30px;
+    padding-left:22px;
+    margin-bottom:25px;
+ }
+input{
+    flex:1;
+    border:none;
+    outline:none;
+    background:transparent;
+    padding:10px;
+    font-weight:12px;
+ }
+ button{
+  border:none;
+  outline:none;
+  color:blue;
+  font-size:20px;
+  text-decoration:none;
+  background:#0125EF;
+  border-radius:15px;
+  padding:18px 50px;
+   cursor:pointer;
+
+}
+
+button:hover {
+  color:white;
+}
+
+ 
+   ul li{
+    list-style:none;
+    font: size 18px;
+    padding:12px 8px 12px 45px;
+    user-select:none;
+    cursor:pointer;
+    position:relative;
+ }
+ ul li::before{
+     content: '';
+     position: absolute;
+     height:30px;
+     width:30px;
+     border-radius:52%;
+     background-image:url(https://tse1.explicit.bing.net/th/id/OIP.Kn9LdYghyt1Fi-FmvOoXuAHaHa?pid=ImgDet&w=184&h=184&c=7&o=7&rm=3);
+     background-size: cover;
+     background-position: center;
+     top:15px;
+     left: 9px;
+ }
+ ul li.checked{
+    color:#FF0303;
+      text-decoration: line-through;
+ }
+ ul li.checked::before{
+    background-image:url(https://static.vecteezy.com/system/resources/previews/016/774/412/non_2x/blue-check-mark-icon-on-transparent-background-free-png.png);
+ }
+ form{
+   width:fit-content;
+   padding:35px;
+   box-shadow: 5px 5px 0 0 rgb(167,66,245);
+   border-radius:15px;
+   border:1px solid;
+   margin-top:50px;
+}
+
+h3{
+   text-align:left;
+   margin-bottom:25px;
+   color: aliceblue;
+}
+
+input,button{
+   color: aliceblue;
+   display:block;
+   padding:12px;
+   margin-top:10px;
+}
+
+.password{
+   display:flex;
+   align-items:center;
+   width:fit-content;
+   border:none;
+}
+
+.password input{
+   display:block;
+   outline:none;
+   background:transparent;
+}
+
+img{
+   margin-left:10px;
+   width:20px;
+}
+
+label{
+   display:flex;
+   align-items:center;
+   font-size:14px;
+   color: aliceblue;
+   cursor:pointer;
+}
