@@ -24,6 +24,7 @@ function addTask(){
 }
 
 function validateForm(){
+  const name = document.getElementById("name").value;
   const email = document.getElementById("email").value;
   const password = document.getElementById("password").value;
   const terms = document.getElementById("terms").checked;
@@ -52,9 +53,14 @@ function showTask(){
 showTask();
 
 function validateForm(){
+  const name = document.getElementById("name").value;
   const email = document.getElementById("email").value;
   const password = document.getElementById("password").value;
   const terms = document.getElementById("terms").checked;
+  if(name ===""){
+    alert("Name must be filled out");
+    return false;
+  } 
   if(email ===""){
     alert("Email must be filled out");
     return false;
@@ -63,12 +69,6 @@ function validateForm(){
     alert("Password must be filled out");
     return false;
   }
-  if(!terms){
-    alert("You must agree to the terms and conditions");
-    return false;
-  }
-  alert("Form submitted successfully!");
-  return true;
   
   if(!terms){
     alert("You must agree to the terms and conditions");
@@ -76,4 +76,4 @@ function validateForm(){
   }
   alert("Form submitted successfully!");
   return true;
-}
+    }
